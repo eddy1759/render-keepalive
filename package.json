@@ -1,0 +1,9 @@
+{
+  "name": "render-keepalive",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  }
+}
